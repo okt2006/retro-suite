@@ -1,0 +1,161 @@
+:root{
+    --main-bg-color: #f1f0d3;
+    --accent-color:#c59955;
+    --alert-color:#d5172d;
+    --secondary-bg-color:#210e6f;
+}
+.html {
+  scroll-behavior: smooth;
+}
+
+/*NAVIGATION BAR*/
+.navbar{
+background-color: var(--secondary-bg-color);
+padding-bottom: 16px;
+padding-top: 16px;
+border-bottom: 1px solid var(--accent-color);
+position: sticky;
+top: 0px;
+}
+.navbar .navbar-brand{
+    color: var(--accent-color);
+    font-weight: bold;
+}
+.navbar .nav-link{
+    color: var(--main-bg-color);
+}
+.navbar .navbar-nav .nav-link.active{
+    color: var(--accent-color);
+}
+.navbar .nav-link:hover{
+    color: var(--accent-color);
+}
+
+/*Hero Sections*/
+.hero{
+    background-image: url(/images/astonMartinDB5Racing.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: var(--main-bg-color);
+}
+.eventsHero{
+    background-image: url(/images/7606260348_9a2b1533d7_b.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/*HERO BUTTONS*/
+.heroBtn{
+    background-color: var(--accent-color);
+    color: var(--secondary-bg-color);
+    font-weight: bold;
+    border: none;
+    margin-right: 10px;
+}
+.heroBtn:hover{
+    background-color: var(--main-bg-color);
+    color: var(--secondary-bg-color);
+}
+
+/* AUCTIONS AND CARDS*/
+.featuredAuctions{
+    background-color: var(--main-bg-color);
+}
+.card{
+    background-color: var(--main-bg-color);
+
+    border: none;
+
+    border-radius: 5px;
+
+    overflow: hidden;
+
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+
+    transition: 0.3s ease;
+
+    height: 100%;
+}
+.card:hover{
+    transform: translateY(-5px) scale(1.02);
+}
+.card-map{
+    width: 100%;
+    height: 200px;
+    border: none;
+    display: block;
+}
+
+/*CARD BUTTONS*/
+.watchBtn{
+    background-color: transparent;
+    border: 1px solid var(--secondary-bg-color);
+    color: var(--secondary-bg-color);
+}
+.watchBtn:hover{
+    background-color: var(--secondary-bg-color);
+    color: var(--main-bg-color);
+}
+.contactBtn{
+    background-color: var(--secondary-bg-color);
+    color: var(--main-bg-color);
+}
+.contactBtn:hover{
+    background-color: var(--accent-color);
+    color: var(--secondary-bg-color);
+}
+.buyBtn{
+    background-color: var(--alert-color);
+    color: var(--main-bg-color);
+}
+.buyBtn:hover{
+    opacity: 0.85;
+}
+
+/*EVENT UPDATES*/
+.newsletter{
+    background-color: var(--secondary-bg-color);
+    color: var(--main-bg-color);
+}
+.eventUpdates{
+    background-color: var(--main-bg-color);
+    border: 1px solid var(--accent-color);
+    color: var(--secondary-bg-color);
+    max-width: 300px;
+}
+.eventUpdates:focus{
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem rgba(197, 153, 85, 0.25);
+    background-color: var(--main-bg-color);
+}
+.newsletter .subscribeBtn{
+    background-color: var(--accent-color);
+    color: var(--secondary-bg-color);
+    font-weight: bold;
+    border: none;
+    white-space: nowrap;
+}
+.subscribeBtn:hover{
+    background-color: var(--main-bg-color);
+    color: var(--secondary-bg-color);
+}
+
+/*EVENTS LISTING*/
+.eventsListing{
+    background-color: var(--main-bg-color);
+}
+
+/*TIMER*/
+.timer{
+    color: var(--alert-color);
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/*FOOTER*/
+footer{
+    background-color: var(--secondary-bg-color);
+    color: var(--main-bg-color);
+    border-top: 1px solid var(--accent-color);
+}
